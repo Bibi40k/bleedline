@@ -57,7 +57,7 @@ saves all of this to a file; **Import profile…** loads it on another Mac.
 Bleedline runs for **15 days** as a trial. After that, Fix layout and
 Process images pause until you add a licence key.
 
-To get a licence, email **dan.serban@gmail.com**. When the key arrives, copy
+To get a licence, email **bleedline@cadolino.ro**. When the key arrives, copy
 it, then click **⚙ Settings → Licence → Paste key**.
 
 ## Uninstall

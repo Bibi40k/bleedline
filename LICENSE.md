@@ -16,4 +16,4 @@ warranty of any kind. The author is not liable for any damage or loss from
 using it, including damage to documents or images. Keep backups of your
 work.
 
-Licences and questions: dan.serban@gmail.com
+Licences and questions: bleedline@cadolino.ro
